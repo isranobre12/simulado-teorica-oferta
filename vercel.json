@@ -1,0 +1,6 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/oferta", "destination": "/index.html" }
+  ]
+}

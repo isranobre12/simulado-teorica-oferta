@@ -334,7 +334,7 @@ footer a{color:inherit;margin:0 6px}
 <footer class="w">
   Simulado da Teórica é um produto independente, sem vínculo com o Detran, a Senatran ou o Ministério dos Transportes.<br>
   Conteúdo baseado no Código de Trânsito Brasileiro (Lei 9.503/97) e na Resolução Contran 1.020/2025.<br><br>
-  <a href="/termos">Termos de uso</a>·<a href="/privacidade">Privacidade</a>·<a href="/">Já comprei</a>
+  <a href="https://simulado-da-teorica.onrender.com/termos">Termos de uso</a>·<a href="https://simulado-da-teorica.onrender.com/privacidade">Privacidade</a>·<a href="https://simulado-da-teorica.onrender.com/">Já comprei</a>
 </footer>
 
 <div class="bar" id="bar" aria-hidden="true"><div class="in"><div class="t"><b>R$ 14,90</b>pagamento único</div><a class="btn blue" data-checkout href="https://pay.seguruspagamentos.com.br/checkout/GQL3DB" rel="noopener" tabindex="-1">Quero o simulado</a></div></div>
@@ -483,7 +483,7 @@ footer a{color:inherit;margin:0 6px}
     body.innerHTML='';show();
   }
   var fb=setTimeout(function(){start(RESERVA)},6000);
-  fetch('/api/demo').then(function(r){return r.json()}).then(function(j){clearTimeout(fb);start(j&&j.questions&&j.questions.length?j.questions:RESERVA)})
+  fetch('/data/demo.json').then(function(r){return r.json()}).then(function(j){clearTimeout(fb);start(j&&j.questions&&j.questions.length?j.questions:RESERVA)})
     .catch(function(){clearTimeout(fb);start(RESERVA)});
 
   /* Teclado: A-D ou 1-4 respondem quando o teste está na tela */
